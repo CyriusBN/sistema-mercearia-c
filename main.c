@@ -1,14 +1,25 @@
+
 /**
  * @file main.c
  * @brief Sistema simples de gerenciamento de uma mercearia.
  *
- * @details
+ * @mainpage Sistema de Gerenciamento de Mercearia
+ *
+ * @section grupo Grupo Desenvolvedor
+ * - Gabriel Henrique J. Da Silva
+ * - Guilherme dos Santos Campos
+ * - Kauan Silva de Andrade
+ * - Cyrius Bernardo do Nascimento
+ *
+ * @section descricao Descricao do Projeto
  * Este programa demonstra, de forma introdutoria, operacoes de cadastro,
  * controle de estoque, vendas, fornecedores, compras e conta fiado.
  * Os dados sao mantidos em vetores na memoria durante a execucao.
  *
- * A documentacao deste arquivo e utilizada pelo Doxygen para gerar
- * a referencia tecnica do projeto.
+ * @section tecnologia Tecnologias Utilizadas
+ * - Linguagem C
+ * - Doxygen
+ * - Git e GitHub
  *
  * @version 1.0
  */
@@ -25,7 +36,6 @@
  * @struct Produto
  * @brief Armazena os dados basicos de um produto da mercearia.
  */
-
 typedef struct {
     int id;
     char nome[50];
@@ -47,7 +57,6 @@ typedef struct {
  * @struct Cliente
  * @brief Armazena os dados de um cliente que pode comprar no fiado.
  */
-
 typedef struct {
     int id;
     char nome[50];
@@ -307,29 +316,48 @@ int receberFiado(int idCliente, float valor) {
 #ifndef TESTE
 int main(void) {
     int opcao;
-    printf("=== SISTEMA SIMPLES DE MERCEARIA ===\n");
+
+    printf("========================================\n");
+    printf("     SISTEMA SIMPLES DE MERCEARIA\n");
+    printf("========================================\n");
+    printf("Grupo Desenvolvedor:\n");
+    printf("Gabriel Henrique J. Da Silva\n");
+    printf("Guilherme dos Santos Campos\n");
+    printf("Kauan Silva de Andrade\n");
+    printf("Cyrius Bernardo do Nascimento\n");
+    printf("----------------------------------------\n");
+
     printf("1 - Cadastrar produto\n");
     printf("2 - Listar alerta de estoque\n");
     printf("3 - Sair\n");
     printf("Opcao: ");
+
     if (scanf("%d", &opcao) != 1) return 0;
 
     if (opcao == 1) {
         int id, qtd, qtdMin;
         float preco;
         char nome[50];
+
         printf("ID: "); scanf("%d", &id);
         printf("Nome (sem espacos): "); scanf("%49s", nome);
         printf("Preco: "); scanf("%f", &preco);
         printf("Quantidade: "); scanf("%d", &qtd);
         printf("Quantidade minima: "); scanf("%d", &qtdMin);
+
         printf(cadastrarProduto(id, nome, preco, qtd, qtdMin) ?
                "Produto cadastrado!\n" : "Nao foi possivel cadastrar.\n");
+
     } else if (opcao == 2) {
         int id;
         printf("ID do produto: "); scanf("%d", &id);
-        printf(alertarEstoque(id) ? "Estoque baixo!\n" : "Estoque suficiente ou produto inexistente.\n");
+
+        printf(alertarEstoque(id) ?
+               "Estoque baixo!\n" :
+               "Estoque suficiente ou produto inexistente.\n");
     }
+
     return 0;
 }
 #endif
+
