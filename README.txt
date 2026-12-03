@@ -10,7 +10,14 @@ O sistema permite organizar informações sobre produtos, estoque, vendas, forne
 
 O projeto possui caráter acadêmico e busca aplicar conceitos fundamentais de programação estruturada, modularização, estruturas de dados, testes de software, documentação e controle de versão.
 
-## 2. Objetivos
+## 2. Integrantes do grupo
+
+- Gabriel Henrique J. da Silva
+- Guilherme dos Santos Campos
+- Kauan Silva de Andrade
+- Cyrius Bernardo do Nascimento
+
+## 3. Objetivos
 
 - Gerenciar o cadastro e a consulta de produtos.
 - Controlar a entrada e saída de mercadorias.
@@ -21,7 +28,7 @@ O projeto possui caráter acadêmico e busca aplicar conceitos fundamentais de p
 - Documentar o código-fonte utilizando Doxygen.
 - Realizar testes utilizando MinUnit.
 
-## 3. Tecnologias utilizadas
+## 4. Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
 |---|---|
@@ -32,7 +39,7 @@ O projeto possui caráter acadêmico e busca aplicar conceitos fundamentais de p
 | Git | Controle de versão |
 | GitHub | Hospedagem e colaboração no projeto |
 
-## 4. Funcionalidades
+## 5. Funcionalidades
 
 O sistema contempla 13 requisitos funcionais, identificados de RF0001 a RF0013.
 
@@ -52,7 +59,7 @@ As funcionalidades abrangem:
 - Consulta de débitos.
 - Controle e atualização de pagamentos.
 
-## 5. Estruturas de dados
+## 6. Estruturas de dados
 
 O programa utiliza estruturas (`struct`) para organizar os dados principais:
 
@@ -64,7 +71,7 @@ Os registros são armazenados em vetores na memória durante a execução do pro
 
 **Observação:** o projeto não utiliza banco de dados externo nem armazenamento persistente. Os dados são mantidos em memória.
 
-## 6. Testes de software
+## 7. Testes de software
 
 Os testes unitários são realizados utilizando o MinUnit, uma estrutura simples para execução e verificação de testes em linguagem C.
 
@@ -76,7 +83,7 @@ Arquivo principal dos testes:
 tests/teste_mercearia.c
 ```
 
-## 7. Documentação com Doxygen
+## 8. Documentação com Doxygen
 
 O projeto utiliza comentários estruturados no código-fonte para gerar documentação automática por meio do Doxygen.
 
@@ -94,7 +101,7 @@ A documentação HTML será gerada no diretório configurado no arquivo `Doxyfil
 
 Para visualizar, abra o arquivo `index.html` gerado.
 
-## 8. Controle de versão
+## 9. Controle de versão
 
 O desenvolvimento é organizado utilizando Git e GitHub, com branches separadas para funcionalidades, testes e documentação.
 
@@ -113,7 +120,7 @@ O desenvolvimento é organizado utilizando Git e GitHub, com branches separadas 
 
 As alterações são registradas por meio de commits e integradas à branch principal utilizando Pull Requests.
 
-## 9. Como executar
+## 10. Como executar
 
 1. Faça o download ou clone o repositório.
 2. Abra o Dev-C++.
@@ -123,7 +130,7 @@ As alterações são registradas por meio de commits e integradas à branch prin
 
 O projeto foi desenvolvido para execução em ambiente de terminal, utilizando recursos da linguagem C.
 
-## 10. Escopo e limitações
+## 11. Escopo e limitações
 
 O sistema foi desenvolvido com foco em simplicidade e aplicação dos conceitos estudados durante o curso.
 
@@ -140,7 +147,3 @@ Entre suas limitações estão:
 O desenvolvimento deste projeto proporciona a aplicação prática de conceitos de programação estruturada, organização de dados, desenvolvimento de testes, documentação de software e gerenciamento de versões.
 
 A proposta é demonstrar a construção de um sistema funcional de gerenciamento de mercearia, respeitando o escopo definido e os requisitos estabelecidos para o projeto.
-
----
-
-**Projeto acadêmico — Análise e Desenvolvimento de Sistemas.**
