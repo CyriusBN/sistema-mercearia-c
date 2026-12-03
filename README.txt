@@ -101,26 +101,7 @@ A documentação HTML será gerada no diretório configurado no arquivo `Doxyfil
 
 Para visualizar, abra o arquivo `index.html` gerado.
 
-## 9. Controle de versão
-
-O desenvolvimento é organizado utilizando Git e GitHub, com branches separadas para funcionalidades, testes e documentação.
-
-### Branches utilizadas
-
-| Branch | Descrição |
-|---|---|
-| `main` | Versão principal do projeto |
-| `feature/cadastro-produtos` | Cadastro e gerenciamento de produtos |
-| `feature/estoque` | Controle de estoque |
-| `feature/vendas` | Registro e consulta de vendas |
-| `feature/fornecedores` | Gerenciamento de fornecedores |
-| `feature/fiado` | Controle de clientes e vendas fiadas |
-| `test/testes-unitarios` | Testes unitários |
-| `docs/documentacao` | Documentação e materiais acadêmicos |
-
-As alterações são registradas por meio de commits e integradas à branch principal utilizando Pull Requests.
-
-## 10. Como executar
+## 9. Como executar
 
 1. Faça o download ou clone o repositório.
 2. Abra o Dev-C++.
@@ -130,7 +111,7 @@ As alterações são registradas por meio de commits e integradas à branch prin
 
 O projeto foi desenvolvido para execução em ambiente de terminal, utilizando recursos da linguagem C.
 
-## 11. Escopo e limitações
+## 10. Escopo e limitações
 
 O sistema foi desenvolvido com foco em simplicidade e aplicação dos conceitos estudados durante o curso.
 
@@ -142,7 +123,7 @@ Entre suas limitações estão:
 - Ausência de integração com sistemas externos.
 - Funcionalidades simplificadas para atender ao escopo acadêmico.
 
-## 12. Considerações finais
+## 11. Considerações finais
 
 O desenvolvimento deste projeto proporciona a aplicação prática de conceitos de programação estruturada, organização de dados, desenvolvimento de testes, documentação de software e gerenciamento de versões.
 
