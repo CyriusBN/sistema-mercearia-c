@@ -1,0 +1,20 @@
+PLANO SIMPLES DE VERSIONAMENTO
+
+main
+develop
+feature/RF0001-produtos
+feature/RF0004-vendas
+feature/RF0006-fornecedores
+feature/RF0011-fiado
+feature/testes-minunit
+docs/documentacao
+
+Cada branch deve representar uma etapa real. Exemplo:
+git switch develop
+git switch -c feature/RF0001-produtos
+git add main.c tests/
+git commit -m "Implementa cadastro simples de produtos"
+git switch develop
+git merge feature/RF0001-produtos
+
+Não é necessário criar uma branch para cada RF se isso gerar branches sem alterações relevantes.

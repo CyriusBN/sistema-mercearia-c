@@ -1,0 +1,362 @@
+\doxysection{main.\+c File Reference}
+\hypertarget{main_8c}{}\label{main_8c}\index{main.c@{main.c}}
+
+
+Sistema simples de gerenciamento de uma mercearia.  
+
+
+{\ttfamily \+\#include $<$stdio.\+h$>$}\newline
+{\ttfamily \+\#include $<$string.\+h$>$}\newline
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_produto}{Produto}}
+\begin{DoxyCompactList}\small\item\em Armazena os dados basicos de um produto da mercearia. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{struct_fornecedor}{Fornecedor}}
+\begin{DoxyCompactList}\small\item\em Armazena os dados basicos de um fornecedor. \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{struct_cliente}{Cliente}}
+\begin{DoxyCompactList}\small\item\em Armazena os dados de um cliente que pode comprar no fiado. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{main_8c_a392fb874e547e582e9c66a08a1f23326}\label{main_8c_a392fb874e547e582e9c66a08a1f23326} 
+\+\#define {\bfseries MAX}~100
+\begin{DoxyCompactList}\small\item\em Quantidade maxima de registros armazenados em cada vetor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{main_8c_a60724a39ac38f41cc69184ae07a6ba8a}{cadastrar\+Produto}} (int id, char nome\+[$\,$]\+, float preco, int qtd, int qtd\+Min)
+\begin{DoxyCompactList}\small\item\em RF0001 -\/ Cadastra um produto na mercearia. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a6ba113dbc8a35662ec14f6ce17f08df7}{precisa\+Repor}} (int id)
+\begin{DoxyCompactList}\small\item\em RF0002 -\/ Verifica se um produto precisa de reposicao. \end{DoxyCompactList}\item 
+float \doxymbox{\hyperlink{main_8c_a733f6c9e77990879124a07fb55d20f50}{gerar\+Relatorio}} (float valores\+[$\,$]\+, int quantidade)
+\begin{DoxyCompactList}\small\item\em RF0003 -\/ Soma os valores de vendas para um relatorio simplificado. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_af5bad4a48492127944f8720374adf01f}{registrar\+Venda}} (int id\+Produto, int qtd)
+\begin{DoxyCompactList}\small\item\em RF0004 -\/ Registra uma venda e atualiza o estoque. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a4e3f43d9af62da941e2e955a65b827e3}{alertar\+Estoque}} (int id\+Produto)
+\begin{DoxyCompactList}\small\item\em RF0005 -\/ Verifica se deve ser exibido um alerta de estoque baixo. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a7658ede2f99864afcd2c0cc10d00629b}{cadastrar\+Fornecedor}} (int id, char nome\+[$\,$]\+)
+\begin{DoxyCompactList}\small\item\em RF0006 -\/ Cadastra um fornecedor. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a8274532dc6a184615718478acd10d61a}{vincular\+Fornecedor}} (int id\+Produto, int id\+Fornecedor)
+\begin{DoxyCompactList}\small\item\em RF0007 -\/ Verifica e realiza logicamente o vinculo entre produto e fornecedor. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a054814e99c7889bf7211855b05888421}{registrar\+Pedido}} (int id\+Fornecedor, int quantidade)
+\begin{DoxyCompactList}\small\item\em RF0008 -\/ Valida o registro simplificado de um pedido de compra. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_af0bf33a2b3c2ed6988c041adda1d6817}{dar\+Entrada}} (int id\+Produto, int quantidade)
+\begin{DoxyCompactList}\small\item\em RF0009 -\/ Registra a entrada de mercadorias no estoque. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_ae5c5be2ebd0f253ce130b15a2699ab3f}{consultar\+Fornecedor}} (int id\+Fornecedor)
+\begin{DoxyCompactList}\small\item\em RF0010 -\/ Consulta se um fornecedor esta cadastrado. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a88a3fd74f3b47f26d2177b48123d61e5}{cadastrar\+Conta\+Fiado}} (int id, char nome\+[$\,$]\+, float limite)
+\begin{DoxyCompactList}\small\item\em RF0011 -\/ Cadastra uma conta de cliente para compras no fiado. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a31c854dd971d75c3f5dbab510c24d778}{registrar\+Fiado}} (int id\+Cliente, float valor)
+\begin{DoxyCompactList}\small\item\em RF0012 -\/ Registra uma compra na conta fiado de um cliente. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8c_a09fe94165e3c6f4247b891d328af4498}{receber\+Fiado}} (int id\+Cliente, float valor)
+\begin{DoxyCompactList}\small\item\em RF0013 -\/ Registra o pagamento de uma divida do cliente. \end{DoxyCompactList}\item 
+\Hypertarget{main_8c_a840291bc02cba5474a4cb46a9b9566fe}\label{main_8c_a840291bc02cba5474a4cb46a9b9566fe} 
+int {\bfseries main} (void)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{main_8c_a11e5f340d283a5a307f45eb9aa8d7c9d}\label{main_8c_a11e5f340d283a5a307f45eb9aa8d7c9d} 
+\doxymbox{\hyperlink{struct_produto}{Produto}} {\bfseries produtos} \+[\doxymbox{\hyperlink{main_8c_a392fb874e547e582e9c66a08a1f23326}{MAX}}]
+\begin{DoxyCompactList}\small\item\em Vetor com os produtos cadastrados. \end{DoxyCompactList}\item 
+\Hypertarget{main_8c_a30f86ddeb83e022696d9da5f5d54e857}\label{main_8c_a30f86ddeb83e022696d9da5f5d54e857} 
+\doxymbox{\hyperlink{struct_fornecedor}{Fornecedor}} {\bfseries fornecedores} \+[\doxymbox{\hyperlink{main_8c_a392fb874e547e582e9c66a08a1f23326}{MAX}}]
+\begin{DoxyCompactList}\small\item\em Vetor com os fornecedores cadastrados. \end{DoxyCompactList}\item 
+\Hypertarget{main_8c_a259073d192c0e319f89b414f38fea5be}\label{main_8c_a259073d192c0e319f89b414f38fea5be} 
+\doxymbox{\hyperlink{struct_cliente}{Cliente}} {\bfseries clientes} \+[\doxymbox{\hyperlink{main_8c_a392fb874e547e582e9c66a08a1f23326}{MAX}}]
+\begin{DoxyCompactList}\small\item\em Vetor com os clientes cadastrados no fiado. \end{DoxyCompactList}\item 
+\Hypertarget{main_8c_a7d24cd9e0ae6aa7d4ed4d62c53e69b30}\label{main_8c_a7d24cd9e0ae6aa7d4ed4d62c53e69b30} 
+int {\bfseries total\+Produtos} = 0
+\begin{DoxyCompactList}\small\item\em Quantidade atual de produtos cadastrados. \end{DoxyCompactList}\item 
+\Hypertarget{main_8c_acc10847659f6af995db9e033f78b29a1}\label{main_8c_acc10847659f6af995db9e033f78b29a1} 
+int {\bfseries total\+Fornecedores} = 0
+\begin{DoxyCompactList}\small\item\em Quantidade atual de fornecedores cadastrados. \end{DoxyCompactList}\item 
+\Hypertarget{main_8c_a63d545d00364fddac1419bb6e93ad8da}\label{main_8c_a63d545d00364fddac1419bb6e93ad8da} 
+int {\bfseries total\+Clientes} = 0
+\begin{DoxyCompactList}\small\item\em Quantidade atual de clientes cadastrados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema simples de gerenciamento de uma mercearia. 
+
+Este programa demonstra, de forma introdutoria, operacoes de cadastro, controle de estoque, vendas, fornecedores, compras e conta fiado. Os dados sao mantidos em vetores na memoria durante a execucao.
+
+A documentacao deste arquivo e utilizada pelo Doxygen para gerar a referencia tecnica do projeto.
+
+\begin{DoxyVersion}{Version}
+1.\+0 
+\end{DoxyVersion}
+
+
+\label{main_8c_doc-func-members}
+\Hypertarget{main_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{main_8c_a4e3f43d9af62da941e2e955a65b827e3}\index{main.c@{main.c}!alertarEstoque@{alertarEstoque}}
+\index{alertarEstoque@{alertarEstoque}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{alertarEstoque()}{alertarEstoque()}}
+{\footnotesize\ttfamily \label{main_8c_a4e3f43d9af62da941e2e955a65b827e3} 
+int alertar\+Estoque (\begin{DoxyParamCaption}\item[{int}]{id\+Produto}{}\end{DoxyParamCaption})}
+
+
+
+RF0005 -\/ Verifica se deve ser exibido um alerta de estoque baixo. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Produto} & Identificador do produto consultado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 quando o estoque esta no minimo ou abaixo dele; 0 caso contrario. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a88a3fd74f3b47f26d2177b48123d61e5}\index{main.c@{main.c}!cadastrarContaFiado@{cadastrarContaFiado}}
+\index{cadastrarContaFiado@{cadastrarContaFiado}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{cadastrarContaFiado()}{cadastrarContaFiado()}}
+{\footnotesize\ttfamily \label{main_8c_a88a3fd74f3b47f26d2177b48123d61e5} 
+int cadastrar\+Conta\+Fiado (\begin{DoxyParamCaption}\item[{int}]{id}{, }\item[{char}]{nome}{\+[$\,$], }\item[{float}]{limite}{}\end{DoxyParamCaption})}
+
+
+
+RF0011 -\/ Cadastra uma conta de cliente para compras no fiado. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador do cliente. \\
+\hline
+{\em nome} & Nome do cliente. \\
+\hline
+{\em limite} & Limite maximo de credito permitido. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se a conta for cadastrada; 0 se os dados forem invalidos ou o vetor estiver cheio. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a7658ede2f99864afcd2c0cc10d00629b}\index{main.c@{main.c}!cadastrarFornecedor@{cadastrarFornecedor}}
+\index{cadastrarFornecedor@{cadastrarFornecedor}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{cadastrarFornecedor()}{cadastrarFornecedor()}}
+{\footnotesize\ttfamily \label{main_8c_a7658ede2f99864afcd2c0cc10d00629b} 
+int cadastrar\+Fornecedor (\begin{DoxyParamCaption}\item[{int}]{id}{, }\item[{char}]{nome}{\+[$\,$]}\end{DoxyParamCaption})}
+
+
+
+RF0006 -\/ Cadastra um fornecedor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador unico do fornecedor. \\
+\hline
+{\em nome} & Nome ou razao social do fornecedor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se o cadastro for realizado; 0 se houver dados invalidos, identificador duplicado ou falta de espaco. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a60724a39ac38f41cc69184ae07a6ba8a}\index{main.c@{main.c}!cadastrarProduto@{cadastrarProduto}}
+\index{cadastrarProduto@{cadastrarProduto}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{cadastrarProduto()}{cadastrarProduto()}}
+{\footnotesize\ttfamily \label{main_8c_a60724a39ac38f41cc69184ae07a6ba8a} 
+int cadastrar\+Produto (\begin{DoxyParamCaption}\item[{int}]{id}{, }\item[{char}]{nome}{\+[$\,$], }\item[{float}]{preco}{, }\item[{int}]{qtd}{, }\item[{int}]{qtd\+Min}{}\end{DoxyParamCaption})}
+
+
+
+RF0001 -\/ Cadastra um produto na mercearia. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador unico do produto. \\
+\hline
+{\em nome} & Nome do produto. \\
+\hline
+{\em preco} & Preco unitario do produto. \\
+\hline
+{\em qtd} & Quantidade inicial em estoque. \\
+\hline
+{\em qtd\+Min} & Quantidade minima para gerar alerta de reposicao. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se o cadastro for realizado; 0 se os dados forem invalidos, o identificador ja existir ou o vetor estiver cheio. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_ae5c5be2ebd0f253ce130b15a2699ab3f}\index{main.c@{main.c}!consultarFornecedor@{consultarFornecedor}}
+\index{consultarFornecedor@{consultarFornecedor}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{consultarFornecedor()}{consultarFornecedor()}}
+{\footnotesize\ttfamily \label{main_8c_ae5c5be2ebd0f253ce130b15a2699ab3f} 
+int consultar\+Fornecedor (\begin{DoxyParamCaption}\item[{int}]{id\+Fornecedor}{}\end{DoxyParamCaption})}
+
+
+
+RF0010 -\/ Consulta se um fornecedor esta cadastrado. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Fornecedor} & Identificador do fornecedor consultado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se o fornecedor for encontrado; 0 caso contrario. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_af0bf33a2b3c2ed6988c041adda1d6817}\index{main.c@{main.c}!darEntrada@{darEntrada}}
+\index{darEntrada@{darEntrada}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{darEntrada()}{darEntrada()}}
+{\footnotesize\ttfamily \label{main_8c_af0bf33a2b3c2ed6988c041adda1d6817} 
+int dar\+Entrada (\begin{DoxyParamCaption}\item[{int}]{id\+Produto}{, }\item[{int}]{quantidade}{}\end{DoxyParamCaption})}
+
+
+
+RF0009 -\/ Registra a entrada de mercadorias no estoque. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Produto} & Identificador do produto recebido. \\
+\hline
+{\em quantidade} & Quantidade recebida. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se a entrada atualizar o estoque; 0 se o produto nao existir ou a quantidade nao for positiva. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a733f6c9e77990879124a07fb55d20f50}\index{main.c@{main.c}!gerarRelatorio@{gerarRelatorio}}
+\index{gerarRelatorio@{gerarRelatorio}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{gerarRelatorio()}{gerarRelatorio()}}
+{\footnotesize\ttfamily \label{main_8c_a733f6c9e77990879124a07fb55d20f50} 
+float gerar\+Relatorio (\begin{DoxyParamCaption}\item[{float}]{valores}{\+[$\,$], }\item[{int}]{quantidade}{}\end{DoxyParamCaption})}
+
+
+
+RF0003 -\/ Soma os valores de vendas para um relatorio simplificado. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em valores} & Vetor contendo os valores das vendas. \\
+\hline
+{\em quantidade} & Quantidade de valores presentes no vetor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Soma dos valores informados. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a6ba113dbc8a35662ec14f6ce17f08df7}\index{main.c@{main.c}!precisaRepor@{precisaRepor}}
+\index{precisaRepor@{precisaRepor}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{precisaRepor()}{precisaRepor()}}
+{\footnotesize\ttfamily \label{main_8c_a6ba113dbc8a35662ec14f6ce17f08df7} 
+int precisa\+Repor (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})}
+
+
+
+RF0002 -\/ Verifica se um produto precisa de reposicao. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador do produto consultado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se a quantidade estiver no minimo ou abaixo dele; 0 caso contrario ou se o produto nao for encontrado. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a09fe94165e3c6f4247b891d328af4498}\index{main.c@{main.c}!receberFiado@{receberFiado}}
+\index{receberFiado@{receberFiado}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{receberFiado()}{receberFiado()}}
+{\footnotesize\ttfamily \label{main_8c_a09fe94165e3c6f4247b891d328af4498} 
+int receber\+Fiado (\begin{DoxyParamCaption}\item[{int}]{id\+Cliente}{, }\item[{float}]{valor}{}\end{DoxyParamCaption})}
+
+
+
+RF0013 -\/ Registra o pagamento de uma divida do cliente. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Cliente} & Identificador do cliente. \\
+\hline
+{\em valor} & Valor recebido como pagamento. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se o pagamento for valido; 0 se o cliente nao existir, o valor nao for positivo ou superar a divida. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a31c854dd971d75c3f5dbab510c24d778}\index{main.c@{main.c}!registrarFiado@{registrarFiado}}
+\index{registrarFiado@{registrarFiado}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{registrarFiado()}{registrarFiado()}}
+{\footnotesize\ttfamily \label{main_8c_a31c854dd971d75c3f5dbab510c24d778} 
+int registrar\+Fiado (\begin{DoxyParamCaption}\item[{int}]{id\+Cliente}{, }\item[{float}]{valor}{}\end{DoxyParamCaption})}
+
+
+
+RF0012 -\/ Registra uma compra na conta fiado de um cliente. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Cliente} & Identificador do cliente. \\
+\hline
+{\em valor} & Valor da compra. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se a compra respeitar o limite de credito; 0 caso contrario. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a054814e99c7889bf7211855b05888421}\index{main.c@{main.c}!registrarPedido@{registrarPedido}}
+\index{registrarPedido@{registrarPedido}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{registrarPedido()}{registrarPedido()}}
+{\footnotesize\ttfamily \label{main_8c_a054814e99c7889bf7211855b05888421} 
+int registrar\+Pedido (\begin{DoxyParamCaption}\item[{int}]{id\+Fornecedor}{, }\item[{int}]{quantidade}{}\end{DoxyParamCaption})}
+
+
+
+RF0008 -\/ Valida o registro simplificado de um pedido de compra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Fornecedor} & Identificador do fornecedor do pedido. \\
+\hline
+{\em quantidade} & Quantidade solicitada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se o fornecedor existir e a quantidade for positiva; 0 caso contrario. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+O prototipo nao armazena os detalhes do pedido nesta versao. 
+\end{DoxyNote}
+\Hypertarget{main_8c_af5bad4a48492127944f8720374adf01f}\index{main.c@{main.c}!registrarVenda@{registrarVenda}}
+\index{registrarVenda@{registrarVenda}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{registrarVenda()}{registrarVenda()}}
+{\footnotesize\ttfamily \label{main_8c_af5bad4a48492127944f8720374adf01f} 
+int registrar\+Venda (\begin{DoxyParamCaption}\item[{int}]{id\+Produto}{, }\item[{int}]{qtd}{}\end{DoxyParamCaption})}
+
+
+
+RF0004 -\/ Registra uma venda e atualiza o estoque. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Produto} & Identificador do produto vendido. \\
+\hline
+{\em qtd} & Quantidade vendida. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se a venda for realizada; 0 se o produto nao existir, a quantidade for invalida ou nao houver estoque suficiente. 
+\end{DoxyReturn}
+\Hypertarget{main_8c_a8274532dc6a184615718478acd10d61a}\index{main.c@{main.c}!vincularFornecedor@{vincularFornecedor}}
+\index{vincularFornecedor@{vincularFornecedor}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{vincularFornecedor()}{vincularFornecedor()}}
+{\footnotesize\ttfamily \label{main_8c_a8274532dc6a184615718478acd10d61a} 
+int vincular\+Fornecedor (\begin{DoxyParamCaption}\item[{int}]{id\+Produto}{, }\item[{int}]{id\+Fornecedor}{}\end{DoxyParamCaption})}
+
+
+
+RF0007 -\/ Verifica e realiza logicamente o vinculo entre produto e fornecedor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Produto} & Identificador do produto. \\
+\hline
+{\em id\+Fornecedor} & Identificador do fornecedor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 se ambos estiverem cadastrados; 0 caso algum nao exista. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+Nesta versao simples, o vinculo e validado, mas nao fica armazenado. 
+\end{DoxyNote}

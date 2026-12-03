@@ -1,0 +1,26 @@
+var main_8c =
+[
+    [ "Produto", "struct_produto.html", null ],
+    [ "Fornecedor", "struct_fornecedor.html", null ],
+    [ "Cliente", "struct_cliente.html", null ],
+    [ "MAX", "main_8c.html#a392fb874e547e582e9c66a08a1f23326", null ],
+    [ "alertarEstoque", "main_8c.html#a4e3f43d9af62da941e2e955a65b827e3", null ],
+    [ "cadastrarContaFiado", "main_8c.html#a88a3fd74f3b47f26d2177b48123d61e5", null ],
+    [ "cadastrarFornecedor", "main_8c.html#a7658ede2f99864afcd2c0cc10d00629b", null ],
+    [ "cadastrarProduto", "main_8c.html#a60724a39ac38f41cc69184ae07a6ba8a", null ],
+    [ "consultarFornecedor", "main_8c.html#ae5c5be2ebd0f253ce130b15a2699ab3f", null ],
+    [ "darEntrada", "main_8c.html#af0bf33a2b3c2ed6988c041adda1d6817", null ],
+    [ "gerarRelatorio", "main_8c.html#a733f6c9e77990879124a07fb55d20f50", null ],
+    [ "precisaRepor", "main_8c.html#a6ba113dbc8a35662ec14f6ce17f08df7", null ],
+    [ "receberFiado", "main_8c.html#a09fe94165e3c6f4247b891d328af4498", null ],
+    [ "registrarFiado", "main_8c.html#a31c854dd971d75c3f5dbab510c24d778", null ],
+    [ "registrarPedido", "main_8c.html#a054814e99c7889bf7211855b05888421", null ],
+    [ "registrarVenda", "main_8c.html#af5bad4a48492127944f8720374adf01f", null ],
+    [ "vincularFornecedor", "main_8c.html#a8274532dc6a184615718478acd10d61a", null ],
+    [ "clientes", "main_8c.html#a259073d192c0e319f89b414f38fea5be", null ],
+    [ "fornecedores", "main_8c.html#a30f86ddeb83e022696d9da5f5d54e857", null ],
+    [ "produtos", "main_8c.html#a11e5f340d283a5a307f45eb9aa8d7c9d", null ],
+    [ "totalClientes", "main_8c.html#a63d545d00364fddac1419bb6e93ad8da", null ],
+    [ "totalFornecedores", "main_8c.html#acc10847659f6af995db9e033f78b29a1", null ],
+    [ "totalProdutos", "main_8c.html#a7d24cd9e0ae6aa7d4ed4d62c53e69b30", null ]
+];
